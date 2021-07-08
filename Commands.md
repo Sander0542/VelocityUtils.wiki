@@ -1,7 +1,14 @@
-## /velocityutils (/vutils)
+## /velocityutils <help|version> (/vutils)
+
+### Help
 Permission: none
 
 Show the help page of the VelocityUtils plugin
+
+### Version
+Permission: `velocityutils.version`
+
+Show information about the versions and author(s) of the VelocityUtils plugin
 
 ## /alert
 Permission: `velocityutils.alert`
