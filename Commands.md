@@ -42,5 +42,5 @@ Send a given player or group to another server of player
 
 ## /serverinfo \<server>
 Permission: `velocityutils.serverinfo`
-## # 
+
 Show information about a given server
