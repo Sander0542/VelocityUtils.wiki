@@ -44,3 +44,8 @@ Send a given player or group to another server of player
 Permission: `velocityutils.serverinfo`
 
 Show information about a given server
+
+## /vstop \<reason>
+Permission: `velocityutils.stop`
+
+Stop the proxy server
